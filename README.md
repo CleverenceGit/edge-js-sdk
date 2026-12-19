@@ -25,7 +25,7 @@ A complete React demo app is included in the `examples/react-demo` directory. Th
 
 ```bash
 # Clone the repository
-git clone https://github.com/cleverence/edge-js-sdk
+git clone https://github.com/CleverenceGit/edge-js-sdk
 cd edge-js-sdk
 
 # Run the example
