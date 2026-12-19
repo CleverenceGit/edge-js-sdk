@@ -1,6 +1,6 @@
 {
   "name": "@cleverence/edge-js-sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "TypeScript SDK for Cleverence Edge - barcode scanning and RFID for web apps",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -67,7 +67,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/cleverence/edge-js-sdk.git"
+    "url": "git+https://github.com/CleverenceGit/edge-js-sdk.git"
   },
   "homepage": "https://cleverence.com/edge",
   "peerDependencies": {
